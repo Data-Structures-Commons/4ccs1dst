@@ -1,4 +1,4 @@
-# Priority Queues & Heaps Problem Set (20 problems, 4 tiers)
+# Priority Queues & Heaps Problem Set
 
 Builds up from basic heap operations, to top-k and scheduling simulations, to two-heap and "regret" greedy techniques (take the best now, swap out a worse choice later).
 

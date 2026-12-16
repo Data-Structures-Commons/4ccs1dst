@@ -1,4 +1,4 @@
-# Lists Problem Set (20 problems, 4 tiers)
+# Lists Problem Set
 
 ## Tier 1: Easy
 

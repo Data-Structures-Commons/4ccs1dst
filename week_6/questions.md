@@ -1,4 +1,4 @@
-# Trees Problem Set (20 problems, 4 tiers)
+# Trees Problem Set
 
 Builds up from binary-tree recursion and traversals, to BST and LCA ideas, to subtree DP, and finally to rerooting and small-to-large merging on general trees.
 

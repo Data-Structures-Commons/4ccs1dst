@@ -1,4 +1,4 @@
-# Maps & Dictionaries Problem Set (20 problems, 4 tiers)
+# Maps & Dictionaries Problem Set
 
 Builds up from frequency counting with hash maps, to grouping by canonical keys, to ordered maps (lower_bound, min/max of keys), and finally to hashing whole sets or states as map keys.
 
