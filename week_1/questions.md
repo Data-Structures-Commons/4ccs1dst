@@ -1,7 +1,5 @@
 # Recursion Problem Set
 
----
-
 ## Tier 1: Easy
 
 | # | Problem | Platform | Difficulty | Recursion idea |
